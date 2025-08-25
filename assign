@@ -1,0 +1,112 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Home</title>
+  <style>
+    :root {
+      --bg: #0f172a; /* slate-900 */
+      --card: #111827ee; /* gray-900 w/ alpha */
+      --text: #e5e7eb; /* gray-200 */
+      --muted: #9ca3af; /* gray-400 */
+      --accent: #22d3ee; /* cyan-400 */
+      --accent-2: #a78bfa; /* violet-400 */
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1000px 600px at 10% 10%, #1f2937 0%, var(--bg) 50%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+    }
+    header { text-align: center; margin-top: 1rem; }
+    header h1 { font-size: clamp(1.8rem, 3vw + 1rem, 3rem); margin: .25rem 0; }
+    header p { color: var(--muted); margin: .25rem 0 1rem; }
+    .pill {
+      display: inline-block; padding: .35rem .75rem; border-radius: 9999px; background: #111827; color: var(--muted); font-size: .9rem; border: 1px solid #2b3445;
+    }
+    nav {
+      display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin: 1rem 0 2rem;
+    }
+    nav a { text-decoration: none; }
+
+    .card {
+      background: var(--card); border: 1px solid #1f2937; border-radius: 16px; padding: 1.25rem; box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    h2 { font-size: 1.25rem; margin: 0 0 .25rem; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat( auto-fit, minmax(260px, 1fr) ); }
+
+    .link-list { list-style: none; padding: 0; margin: .5rem 0 0; }
+    .link-list li { margin: .4rem 0; }
+    .link-list a { color: var(--accent); text-decoration: none; }
+    .link-list a:hover { text-decoration: underline; }
+
+    .footer { text-align: center; color: var(--muted); margin-top: 2rem; font-size: .95rem; }
+    .email { color: var(--accent-2); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="pill">Welcome</span>
+      <h1>Your Name</h1>
+      <p>Short tagline about you — e.g., Student • Web Developer • Tech Enthusiast</p>
+      <nav aria-label="Quick links">
+        <a class="pill" href="#links">Links</a>
+        <a class="pill" href="#contact">Contact</a>
+        <a class="pill" href="#future">10 Years From Now</a>
+        <a class="pill" href="#projects">Projects</a>
+      </nav>
+    </header>
+
+    <section id="links" class="grid" aria-labelledby="links-title">
+      <div class="card">
+        <h2 id="links-title">Links</h2>
+        <p style="margin-top:0;color:var(--muted)">At least four different links (assignment requirement).</p>
+        <ul class="link-list">
+          <li>\u2192 <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">My GitHub</a></li>
+          <li>\u2192 <a href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noreferrer">My LinkedIn</a></li>
+          <li>\u2192 <a href="resume.pdf" target="_blank" rel="noreferrer">Resume (PDF)</a></li>
+          <li>\u2192 <a href="https://yourblog.example.com" target="_blank" rel="noreferrer">Personal Blog</a></li>
+          <!-- Add or change links as you like -->
+        </ul>
+      </div>
+
+      <div id="projects" class="card">
+        <h2>Featured Projects</h2>
+        <ul class="link-list">
+          <li>\u2192 <a href="https://example.com/project-1" target="_blank" rel="noreferrer">Project One</a> — small description.</li>
+          <li>\u2192 <a href="https://example.com/project-2" target="_blank" rel="noreferrer">Project Two</a> — small description.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="future" class="card" style="margin-top:1rem" aria-labelledby="future-title">
+      <h2 id="future-title">Ten Years From Now</h2>
+      <p>
+        Ten years from now, I see myself leading a small, high-impact product team that ships tools people genuinely love.
+        I will have grown from a junior into a thoughtful engineer who can design systems end-to-end, mentor newcomers,
+        and explain ideas clearly to non-technical partners. Outside of work, I hope to teach weekend workshops,
+        contribute to open-source, and support programs that help students learn to code. Most of all, I want a balanced
+        life—curious, useful, and kind.
+      </p>
+    </section>
+
+    <section id="contact" class="card" style="margin-top:1rem" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Email me at <a class="email" href="mailto:youremail@example.com">ferozahamnaferoza@gmail.com</a></p>
+    </section>
+
+    <p class="footer">\u00A9 <span id="year"></span> Your Name</p>
+  </div>
+
+  <script>
+    // updates the footer year automatically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
